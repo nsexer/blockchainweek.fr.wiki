@@ -1,3 +1,3 @@
 Welcome to the blockchainweek.fr wiki!
 
-Follow this [guide](https://github.com/nsexer/blockchainweek.fr/wiki/Contributing) in order to include your project.
+Create an [issue](https://github.com/nsexer/blockchainweek.fr/issues/new) in order to include your project.
